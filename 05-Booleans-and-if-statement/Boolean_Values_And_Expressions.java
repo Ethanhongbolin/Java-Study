@@ -47,9 +47,10 @@ public class Boolean_Values_And_Expressions {
         boolean c = false;
     
         boolean result = !a && b || c;
+        IO.println("result: " + result);
         //these two are the same
         boolean result1 = ((!a) && b) || c;
-
+        IO.println("result1: " + result1);
         //Short-circuit evaluation *********************
 
         String name = null;

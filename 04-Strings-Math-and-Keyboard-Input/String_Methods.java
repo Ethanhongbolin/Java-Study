@@ -19,7 +19,7 @@ public class String_Methods {
         //length()
         String name = "JAVA-2026";
         System.out.println("Length of name: " + name.length());
-
+        
         //trim
         String name2 = "   JAVA-2026   ";
         System.out.println("name2: " + name2.trim());

@@ -11,9 +11,11 @@ public class ReviewNotes {
 
         // String num_Text = String.valueOf(num);
 
-        byte number1 = Byte.parseByte(IO.readln("Give me first number"));
-        byte number2 = Byte.parseByte(IO.readln("Give me second number"));
-        byte sum = (byte) (number1 + number2);
-        IO.println(sum);
+        // byte number1 = Byte.parseByte(IO.readln("Give me first number"));
+        // byte number2 = Byte.parseByte(IO.readln("Give me second number"));
+        // byte sum = (byte) (number1 + number2);
+        // IO.println(sum);
+
+        
     }
 }
