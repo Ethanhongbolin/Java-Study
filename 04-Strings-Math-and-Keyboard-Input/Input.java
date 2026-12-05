@@ -8,6 +8,8 @@ public class Input {
         String age1 = IO.readln();
         IO.println("Your age is: " + age1 + ".");
 
+        String age100 = IO.readln("What is your age");
+        IO.println(age100);
         //Converting String to Integer
         String ageText = IO.readln("Enter your age as a whole number: ");
         int age = Integer.parseInt(ageText);

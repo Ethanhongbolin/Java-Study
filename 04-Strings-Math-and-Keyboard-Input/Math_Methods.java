@@ -16,7 +16,9 @@ public class Math_Methods {
         System.out.println("Math.random() * 100 + 1: " + (int)(Math.random() * 100 + 1)); //random integer between 1 and 100
         System.out.println("Math.random() * 100 + 1: " + (int)(Math.random() * 100 +    1)); //random integer between 1 and 100
         System.out.println(Math.PI); //pi
-        System.out.println(Math.E); //e
+        System.out.println(Math.E); //e 
+
+        
 
         
 

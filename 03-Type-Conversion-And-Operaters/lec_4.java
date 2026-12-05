@@ -38,7 +38,7 @@ public class lec_4 {
         byte smallerCount = (byte) count; //8 //ERROR because the int is bigger than byte, so it can not be converted to smaller data type
         long largeCount = count; //64bits
         double measurement = count; //64bits
-
+        IO.println(smallerCount);
         double wrongAverage = (double) (5 / 2); //2.0   5 divided by 2 is 2 with a remainder of 1, and then the 2 is converted to 2.0, so the answer is 2.0
         double rightAverage = (double) 5 / 2;//2.5      5 goes into 5.0 and than 2 goes into 2.0 and then they divide
 

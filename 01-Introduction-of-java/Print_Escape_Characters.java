@@ -1,7 +1,4 @@
 
-// 01 - 
-
-import java.util.Scanner;
 
 public class Print_Escape_Characters {
     
